@@ -2,6 +2,16 @@
 
 한국어 글을 **쓰고, 진단하고, 고치고, 평가하는** 스킬입니다. 내용을 이해한 편집자처럼 사실과 의미를 지키면서, 독자에게 문제가 되는 부분만 원인에 맞는 범위로 고칩니다. 이미 자연스러운 문장은 그대로 둡니다. AI 문체를 숨기거나 탐지기를 피하는 도구가 아닙니다.
 
+## 설치
+
+Claude Code:
+
+```bash
+/plugin install korean-writing-editor --marketplace obov/korean-writing-editor#dist
+```
+
+ChatGPT: [Releases](https://github.com/obov/korean-writing-editor/releases/latest)의 `-chatgpt.zip`을 Plugins > Upload plugin에 올립니다.
+
 ## 이렇게 요청하세요
 
 - "이 문단 자연스럽게 다듬어줘" → 수정본, 변경 내역, 보존 확인

@@ -37,6 +37,8 @@ AI 문체를 지우거나 탐지기를 피하는 도구가 아닙니다. 내용�
 ```bash
 claude plugin marketplace add "obov/korean-writing-editor#dist"
 claude plugin install korean-writing-editor@korean-writing-plugins
+# 또는 한 줄로 (Claude Code 2.1.292+)
+claude plugin install korean-writing-editor --marketplace "obov/korean-writing-editor#dist"
 ```
 
 `dist` 브랜치에는 CI가 빌드한 plugin 묶음(스킬, 아이콘, README)만 있습니다. 평가 자료와 문서는 설치되지 않습니다.

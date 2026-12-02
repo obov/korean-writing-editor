@@ -1,0 +1,90 @@
+# main push = Claude plugin 묶음을 dist 브랜치에 커밋 (사용자 설치 = claude plugin marketplace add "obov/korean-writing-editor#dist")
+# v* 태그 = GitHub Release (ChatGPT 업로드 ZIP · Claude 묶음 ZIP)
+name: publish
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: 버전 일치 (SKILL.md · mext.config.ts · package.json · 태그)
+        run: |
+          pkg=$(node -p "require('./package.json').version")
+          skill=$(sed -n 's/^  version: "\(.*\)"$/\1/p' skills/korean-writing-editor/SKILL.md)
+          cfg=$(sed -n 's/^    version: "\(.*\)",$/\1/p' mext.config.ts)
+          echo "package=$pkg skill=$skill config=$cfg"
+          test "$pkg" = "$skill" && test "$pkg" = "$cfg"
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then test "${GITHUB_REF_NAME}" = "v$pkg"; fi
+          echo "VERSION=$pkg" >> "$GITHUB_ENV"
+
+      - name: ChatGPT 업로드 ZIP
+        run: |
+          npm run build:upload
+          mkdir -p dist
+          cp .mext/targets/openai-upload.zip "dist/korean-writing-editor-${VERSION}-chatgpt.zip"
+
+      - name: Claude 묶음 (README · LICENSE 포함)
+        run: |
+          npm run build:claude
+          (cd .mext/targets/claude && zip -qrX "$GITHUB_WORKSPACE/dist/korean-writing-editor-${VERSION}-claude.zip" .)
+
+      - name: dist 브랜치 갱신 (main 만)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          src="$(git rev-parse --short HEAD)"
+          if git ls-remote --exit-code --heads origin dist > /dev/null; then
+            git worktree add -q ../dist-tree origin/dist && (cd ../dist-tree && git switch -q -c dist)
+          else
+            git worktree add -q --orphan -b dist ../dist-tree
+          fi
+          cd ../dist-tree
+          git rm -rq --ignore-unmatch . > /dev/null
+          cp -R "$GITHUB_WORKSPACE/.mext/targets/claude/." .
+          git add -A
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -q -m "build: Claude plugin ${VERSION} (main ${src})"
+          git push -q origin dist
+
+      - name: GitHub Release (v* 태그만)
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" dist/*.zip \
+            --title "korean-writing-editor ${VERSION}" \
+            --notes-file - <<NOTES
+          ## 설치
+
+          **Claude Code**
+          \`\`\`bash
+          claude plugin marketplace add "obov/korean-writing-editor#dist"
+          claude plugin install korean-writing-editor@korean-writing-plugins
+          \`\`\`
+
+          **ChatGPT**: \`korean-writing-editor-${VERSION}-chatgpt.zip\` 을 내려받아 ChatGPT > Plugins > Upload plugin 에 올립니다.
+
+          **스킬 폴더만**: \`korean-writing-editor-${VERSION}-claude.zip\` 안의 \`skills/korean-writing-editor\` 를 하네스의 스킬 폴더에 복사합니다.
+          NOTES

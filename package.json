@@ -19,6 +19,8 @@
   "scripts": {
     "build": "mext build --target all",
     "build:upload": "mext build --target openai --bundle upload --archive",
+    "build:claude": "mext build --target claude && cp PLUGIN_README.md .mext/targets/claude/README.md && cp LICENSE .mext/targets/claude/LICENSE",
+    "validate:claude": "claude plugin validate .mext/targets/claude --profile directory",
     "test": "mext test --target all"
   },
   "devDependencies": {

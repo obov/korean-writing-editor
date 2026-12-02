@@ -1,3 +1,5 @@
+<img src="assets/icon.svg" width="72" alt="" align="right">
+
 # korean-writing-editor
 
 [![ci](https://github.com/obov/korean-writing-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/obov/korean-writing-editor/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -30,42 +32,43 @@ AI 문체를 지우거나 탐지기를 피하는 도구가 아닙니다. 내용�
 
 ## 설치
 
-스킬 본체는 `skills/korean-writing-editor/`입니다. Agent Skills 형식(`SKILL.md` + `references/` + `scripts/`)을 따르므로, 스킬 폴더를 읽을 수 있는 에이전트라면 어디서든 씁니다. 폴더 이름은 `korean-writing-editor`로 유지하세요(`name` 필드와 같아야 합니다).
-
-**Claude Code (plugin)**
+**Claude Code**
 
 ```bash
-npm install && npm run build
-claude plugin marketplace add ./.mext/targets/claude
+claude plugin marketplace add "obov/korean-writing-editor#dist"
 claude plugin install korean-writing-editor@korean-writing-plugins
-# 설치 없이 한 번만 써 보기: claude --plugin-dir .mext/targets/claude
 ```
 
-**Claude Code (스킬 폴더 복사)**
+`dist` 브랜치에는 CI가 빌드한 plugin 묶음(스킬, 아이콘, README)만 있습니다. 평가 자료와 문서는 설치되지 않습니다.
+
+**ChatGPT**: [Releases](https://github.com/obov/korean-writing-editor/releases/latest)에서 `korean-writing-editor-<버전>-chatgpt.zip`을 내려받아 ChatGPT > Plugins > Upload plugin에 올립니다.
+
+**스킬 폴더 복사 (Claude Code, Codex CLI 등)**
 
 ```bash
-# 개인 스킬
-cp -r skills/korean-writing-editor ~/.claude/skills/
-# 또는 프로젝트 스킬
-cp -r skills/korean-writing-editor .claude/skills/
+cp -r skills/korean-writing-editor ~/.claude/skills/     # Claude Code 개인 스킬
+cp -r skills/korean-writing-editor ~/.codex/skills/      # Codex CLI
 ```
 
-**ChatGPT**: `npm run build:upload`로 만든 `.mext/targets/openai-upload.zip`을 ChatGPT > Plugins > Upload plugin에 올립니다.
+폴더 이름은 `korean-writing-editor`로 유지하세요(`name` 필드와 같아야 합니다). 스킬 폴더를 지원하지 않는 하네스라면 작업 지시에 "`skills/korean-writing-editor/SKILL.md`를 읽고 따르라"고 적으세요. 특정 도구 이름에 의존하지 않습니다.
 
-**Codex CLI 등 다른 하네스**: 해당 하네스의 스킬 폴더(예: `~/.codex/skills/`)에 `skills/korean-writing-editor`를 복사하거나, 지원하지 않는 하네스라면 작업 지시에 "`skills/korean-writing-editor/SKILL.md`를 읽고 따르라"고 적으세요. 특정 도구 이름에 의존하지 않습니다.
+## plugin 빌드와 배포 (mext)
 
-## plugin 빌드 (mext)
-
-[mext](https://www.npmjs.com/package/@obov/mext) 0.12.0으로 스킬 하나를 ChatGPT · Claude plugin으로 묶습니다. MCP 명령어 없는 plugin 전용 프로젝트입니다. 설정은 `mext.config.ts`에 있습니다.
+[mext](https://www.npmjs.com/package/@obov/mext) 0.12.0으로 스킬 하나를 ChatGPT · Claude plugin으로 묶습니다. MCP 명령어 없는 plugin 전용 프로젝트이고, 설정은 `mext.config.ts`에 있습니다.
 
 ```bash
 npm install
-npm run build          # .mext/targets/openai · .mext/targets/claude (plugin.json, marketplace.json)
-npm run build:upload   # .mext/targets/openai-upload.zip (ChatGPT 업로드용)
-npm test               # 묶음 점검, claude plugin validate (PATH에 claude가 있을 때)
+npm run build             # .mext/targets/openai · .mext/targets/claude
+npm run build:upload      # .mext/targets/openai-upload.zip (ChatGPT 업로드용)
+npm run build:claude      # Claude 묶음 + plugin README(PLUGIN_README.md) · LICENSE
+npm run validate:claude   # claude plugin validate --profile directory (디렉터리 제출 기준)
+npm test                  # 묶음 점검
 ```
 
-묶음에는 `skills/korean-writing-editor/`만 들어갑니다. `evals/`, `docs/`는 저장소 맨 위에 있어 배포되지 않습니다. 버전을 올릴 때는 `mext.config.ts`의 `plugin.version`과 `package.json`의 `version`을 함께 바꾸세요. 스킬 폴더의 `LICENSE`, `ATTRIBUTIONS.md`는 맨 위 파일의 복사본이므로 맨 위를 고치면 같이 고치세요.
+- 묶음에는 `skills/korean-writing-editor/`와 `assets/icon.png`만 들어갑니다. `evals/`, `docs/`는 배포되지 않습니다.
+- main에 push하면 `publish` 워크플로가 Claude 묶음을 `dist` 브랜치에 커밋합니다. `v<버전>` 태그를 push하면 ChatGPT·Claude 묶음 ZIP을 GitHub Release에 올립니다.
+- 버전을 올릴 때는 `skills/korean-writing-editor/SKILL.md`의 `metadata.version`, `mext.config.ts`의 `plugin.version`, `package.json`의 `version`을 함께 바꿉니다(워크플로가 일치를 검사합니다). 스킬 폴더의 `LICENSE`, `ATTRIBUTIONS.md`는 맨 위 파일의 복사본입니다.
+- 아이콘 원본은 `assets/icon.svg`이고, `rsvg-convert -w 1024 -h 1024 assets/icon.svg -o assets/icon.png`로 PNG를 만듭니다(Claude 디렉터리는 PNG·JPEG만 받습니다).
 
 ## 사용 예
 
@@ -102,6 +105,8 @@ skills/korean-writing-editor/   스킬 본체 (배포 대상)
   scripts/                      preservation_check.py
 evals/                          평가 사례 29개, 실행·익명화·집계 스크립트, 결과
 docs/                           조사, 스킬 비교, 충돌 해결, 구조, 설계 결정
+assets/                         plugin 아이콘 (SVG 원본, PNG)
+PLUGIN_README.md                plugin 묶음에 들어가는 README
 mext.config.ts, package.json    plugin 빌드 설정
 ```
 
@@ -138,7 +143,7 @@ mext.config.ts, package.json    plugin 빌드 설정
 
 ## 기여
 
-스킬이 사실을 바꿨거나 멀쩡한 문장을 고친 사례, 한국어 원어민의 결과 비교 의견이 가장 도움이 됩니다. [CONTRIBUTING.md](CONTRIBUTING.md)와 [행동 강령](CODE_OF_CONDUCT.md)을 읽어 주세요. 보안 문제는 [SECURITY.md](SECURITY.md)의 방법으로 비공개 제보해 주세요.
+스킬이 사실을 바꿨거나 멀쩡한 문장을 고친 사례, 한국어 원어민의 결과 비교 의견이 가장 도움이 됩니다. [CONTRIBUTING.md](CONTRIBUTING.md)와 [행동 강령](CODE_OF_CONDUCT.md)을 읽어 주세요. 보안 문제는 [SECURITY.md](SECURITY.md)의 방법으로 비공개 제보해 주세요. 이 plugin은 어떤 정보도 수집하지 않습니다([개인정보 처리방침](PRIVACY.md)).
 
 ## 출처
 

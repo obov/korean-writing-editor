@@ -109,7 +109,7 @@ Write와 Edit 모두에 적용한다.
 
 ## 6. preservation_check.py
 
-`scripts/preservation_check.py`는 감사의 일부를 기계적으로 돕는다.
+`scripts/preservation_check.py`는 감사의 일부를 기계적으로 돕는다. 스킬 폴더를 직접 설치한 경우에만 있다(ChatGPT·Claude plugin 묶음에는 들어 있지 않다). 없으면 아래 항목을 직접 대조한다.
 
 ```bash
 python3 scripts/preservation_check.py --before 원문.txt --after 수정본.txt

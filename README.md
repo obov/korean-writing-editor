@@ -68,7 +68,7 @@ npm run validate:claude   # claude plugin validate --profile directory (디렉�
 npm test                  # 묶음 점검
 ```
 
-- 묶음에는 `skills/korean-writing-editor/`, `assets/icon.png`, plugin README(`PLUGIN_README.md`, 설정 `plugin.readme`), `LICENSE`만 들어갑니다. `evals/`, `docs/`는 배포되지 않습니다.
+- 묶음에는 `skills/korean-writing-editor/`(`scripts/` 제외), `assets/icon.png`, plugin README(`PLUGIN_README.md`, 설정 `plugin.readme`), `LICENSE`만 들어갑니다. `scripts/preservation_check.py`는 Claude 디렉터리가 인증 조직이 아닌 곳의 스크립트를 받지 않아 plugin 묶음에서 뺐습니다. 스킬 폴더를 직접 복사하면 함께 설치됩니다. `evals/`, `docs/`는 배포되지 않습니다.
 - main에 push하면 `publish` 워크플로가 Claude 묶음을 `dist` 브랜치에 커밋합니다. `v<버전>` 태그를 push하면 ChatGPT 업로드용·공개 제출용 ZIP과 Claude 묶음 ZIP을 GitHub Release에 올립니다.
 - 버전을 올릴 때는 `skills/korean-writing-editor/SKILL.md`의 `metadata.version`, `mext.config.ts`의 `plugin.version`, `package.json`의 `version`을 함께 바꿉니다(워크플로가 일치를 검사합니다). 스킬 폴더의 `LICENSE`, `ATTRIBUTIONS.md`는 맨 위 파일의 복사본입니다.
 - 아이콘 원본은 `assets/icon.svg`이고, `rsvg-convert -w 1024 -h 1024 assets/icon.svg -o assets/icon.png`로 PNG를 만듭니다(Claude 디렉터리는 PNG·JPEG만 받습니다).
@@ -92,6 +92,8 @@ npm test                  # 묶음 점검
 자료(원본 기사, 대본 요약, 사실 목록)를 함께 주면, 모호한 표현을 자료의 구체 정보로 바꾸고 사실 오류를 확인할 수 있습니다. 자료가 없으면 원문 밖의 사실을 더하지 않습니다.
 
 ## 보존 점검 스크립트 (선택)
+
+스킬 폴더를 직접 복사해 설치한 경우에만 들어 있습니다(plugin 설치본에는 없고, 스킬은 같은 항목을 직접 대조합니다).
 
 ```bash
 python3 skills/korean-writing-editor/scripts/preservation_check.py --before 원문.txt --after 수정본.txt [--source 자료.txt] [--json]

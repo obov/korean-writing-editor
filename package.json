@@ -1,6 +1,6 @@
 {
   "name": "korean-writing-editor",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "type": "module",
   "description": "한국어 글 작성·진단·편집·평가 Agent Skill (ChatGPT · Claude plugin)",

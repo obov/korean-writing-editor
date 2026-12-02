@@ -56,19 +56,20 @@ cp -r skills/korean-writing-editor ~/.codex/skills/      # Codex CLI
 
 ## plugin 빌드와 배포 (mext)
 
-[mext](https://www.npmjs.com/package/@obov/mext) 0.12.0으로 스킬 하나를 ChatGPT · Claude plugin으로 묶습니다. MCP 명령어 없는 plugin 전용 프로젝트이고, 설정은 `mext.config.ts`에 있습니다.
+[mext](https://www.npmjs.com/package/@obov/mext) 0.13.0으로 스킬 하나를 ChatGPT · Claude plugin으로 묶습니다. MCP 명령어 없는 plugin 전용 프로젝트이고, 설정은 `mext.config.ts`에 있습니다.
 
 ```bash
 npm install
 npm run build             # .mext/targets/openai · .mext/targets/claude
 npm run build:upload      # .mext/targets/openai-upload.zip (ChatGPT 업로드용)
-npm run build:claude      # Claude 묶음 + plugin README(PLUGIN_README.md) · LICENSE
+npm run build:portal      # .mext/targets/openai-portal.zip (ChatGPT 공개 디렉터리 제출용, 제출 규칙 검사)
+npm run build:claude      # .mext/targets/claude (dist 브랜치와 같은 내용)
 npm run validate:claude   # claude plugin validate --profile directory (디렉터리 제출 기준)
 npm test                  # 묶음 점검
 ```
 
-- 묶음에는 `skills/korean-writing-editor/`와 `assets/icon.png`만 들어갑니다. `evals/`, `docs/`는 배포되지 않습니다.
-- main에 push하면 `publish` 워크플로가 Claude 묶음을 `dist` 브랜치에 커밋합니다. `v<버전>` 태그를 push하면 ChatGPT·Claude 묶음 ZIP을 GitHub Release에 올립니다.
+- 묶음에는 `skills/korean-writing-editor/`, `assets/icon.png`, plugin README(`PLUGIN_README.md`, 설정 `plugin.readme`), `LICENSE`만 들어갑니다. `evals/`, `docs/`는 배포되지 않습니다.
+- main에 push하면 `publish` 워크플로가 Claude 묶음을 `dist` 브랜치에 커밋합니다. `v<버전>` 태그를 push하면 ChatGPT 업로드용·공개 제출용 ZIP과 Claude 묶음 ZIP을 GitHub Release에 올립니다.
 - 버전을 올릴 때는 `skills/korean-writing-editor/SKILL.md`의 `metadata.version`, `mext.config.ts`의 `plugin.version`, `package.json`의 `version`을 함께 바꿉니다(워크플로가 일치를 검사합니다). 스킬 폴더의 `LICENSE`, `ATTRIBUTIONS.md`는 맨 위 파일의 복사본입니다.
 - 아이콘 원본은 `assets/icon.svg`이고, `rsvg-convert -w 1024 -h 1024 assets/icon.svg -o assets/icon.png`로 PNG를 만듭니다(Claude 디렉터리는 PNG·JPEG만 받습니다).
 

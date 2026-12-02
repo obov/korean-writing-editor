@@ -30,10 +30,10 @@ korean-writing-editor/                   # 저장소 (mext plugin 전용 프로�
 │   └── results/                     # raw 결과, 블라인드 입력, 판정, 집계, 나란히 보기
 ├── docs/                            # 조사·비교·충돌 해결·구조·설계 결정 (스킬 실행 시 읽지 않음)
 ├── assets/icon.svg · icon.png       # plugin 아이콘 (ChatGPT logo · composerIcon, Claude icon)
-├── PLUGIN_README.md                 # Claude plugin 묶음의 README (디렉터리 제출 요건)
+├── PLUGIN_README.md                 # plugin 묶음의 README (plugin.readme, Claude 디렉터리 제출 요건)
 ├── PRIVACY.md                       # 개인정보 처리방침 (수집 없음)
 ├── mext.config.ts                   # plugin 설정 (ChatGPT · Claude)
-├── package.json                     # devDependency @obov/mext 0.12.0, build · test 스크립트
+├── package.json                     # devDependency @obov/mext 0.13.0, build · test 스크립트
 ├── README.md
 ├── ATTRIBUTIONS.md
 └── LICENSE

@@ -27,6 +27,8 @@ jobs:
         run: |
           npm run build:upload
           mkdir -p dist && cp .mext/targets/openai-upload.zip dist/korean-writing-editor-openai-upload.zip
+      - name: ChatGPT 공개 디렉터리 제출 규칙 (--bundle portal)
+        run: npm run build:portal
       - name: plugin 묶음 (ChatGPT · Claude)
         run: npm run build
       - name: 묶음 점검

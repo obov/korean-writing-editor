@@ -1,5 +1,5 @@
 # main push = Claude plugin 묶음을 dist 브랜치에 커밋 (사용자 설치 = claude plugin marketplace add "obov/korean-writing-editor#dist")
-# v* 태그 = GitHub Release (ChatGPT 업로드 ZIP · Claude 묶음 ZIP)
+# v* 태그 = GitHub Release (ChatGPT 업로드 ZIP · 공개 디렉터리 제출 ZIP · Claude 묶음 ZIP)
 name: publish
 
 on:
@@ -38,11 +38,13 @@ jobs:
           if [ "${GITHUB_REF_TYPE}" = "tag" ]; then test "${GITHUB_REF_NAME}" = "v$pkg"; fi
           echo "VERSION=$pkg" >> "$GITHUB_ENV"
 
-      - name: ChatGPT 업로드 ZIP
+      - name: ChatGPT 업로드 ZIP · 공개 디렉터리 제출 ZIP
         run: |
-          npm run build:upload
           mkdir -p dist
+          npm run build:upload
           cp .mext/targets/openai-upload.zip "dist/korean-writing-editor-${VERSION}-chatgpt.zip"
+          npm run build:portal
+          cp .mext/targets/openai-portal.zip "dist/korean-writing-editor-${VERSION}-chatgpt-portal.zip"
 
       - name: Claude 묶음 (README · LICENSE 포함)
         run: |
@@ -85,6 +87,8 @@ jobs:
           \`\`\`
 
           **ChatGPT**: \`korean-writing-editor-${VERSION}-chatgpt.zip\` 을 내려받아 ChatGPT > Plugins > Upload plugin 에 올립니다.
+
+          **ChatGPT 공개 디렉터리 제출용**: \`korean-writing-editor-${VERSION}-chatgpt-portal.zip\` (OpenAI 개발자 포털 > Create plugin > Skills only)
 
           **스킬 폴더만**: \`korean-writing-editor-${VERSION}-claude.zip\` 안의 \`skills/korean-writing-editor\` 를 하네스의 스킬 폴더에 복사합니다.
           NOTES

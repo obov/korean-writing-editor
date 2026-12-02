@@ -1,6 +1,6 @@
 {
   "name": "korean-writing-editor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "한국어 글 작성·진단·편집·평가 Agent Skill (ChatGPT · Claude plugin)",
@@ -19,11 +19,12 @@
   "scripts": {
     "build": "mext build --target all",
     "build:upload": "mext build --target openai --bundle upload --archive",
-    "build:claude": "mext build --target claude && cp PLUGIN_README.md .mext/targets/claude/README.md && cp LICENSE .mext/targets/claude/LICENSE",
+    "build:portal": "mext build --target openai --bundle portal --archive",
+    "build:claude": "mext build --target claude",
     "validate:claude": "claude plugin validate .mext/targets/claude --profile directory",
     "test": "mext test --target all"
   },
   "devDependencies": {
-    "@obov/mext": "0.12.0"
+    "@obov/mext": "^0.13.0"
   }
 }

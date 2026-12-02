@@ -191,24 +191,24 @@
     "gate_fail_agreement": "133/139"
   },
   "mechanical": {
-    "C2_kskill_korean_humanizer": {
-      "mean_signal_count": 0.19,
-      "mean_change_rate": 29.1,
-      "kept_verbatim_of_5_good_texts": 5
-    },
     "C0_no_skill": {
       "mean_signal_count": 0.5,
       "mean_change_rate": 43.9,
       "kept_verbatim_of_5_good_texts": 3
     },
-    "C3_blader_humanizer": {
-      "mean_signal_count": 0.54,
-      "mean_change_rate": 44.6,
-      "kept_verbatim_of_5_good_texts": 5
-    },
     "C1_daleseo_humanizer": {
       "mean_signal_count": 0.42,
       "mean_change_rate": 39.8,
+      "kept_verbatim_of_5_good_texts": 5
+    },
+    "C2_kskill_korean_humanizer": {
+      "mean_signal_count": 0.19,
+      "mean_change_rate": 29.1,
+      "kept_verbatim_of_5_good_texts": 5
+    },
+    "C3_blader_humanizer": {
+      "mean_signal_count": 0.54,
+      "mean_change_rate": 44.6,
       "kept_verbatim_of_5_good_texts": 5
     },
     "C4_korean_writing_editor": {

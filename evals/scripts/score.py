@@ -43,8 +43,8 @@ def load(path):
 def main() -> None:
     cases = {c["id"]: c for c in load(CASES)["cases"]}
     key = load(os.path.join(RES, "blind", "key.json"))["key"]
-    raw = {os.path.splitext(os.path.basename(p))[0]: load(p) for p in glob.glob(os.path.join(RES, "raw", "*.json"))}
-    judgments = {os.path.splitext(os.path.basename(p))[0]: load(p) for p in glob.glob(os.path.join(RES, "judgments", "*.json"))}
+    raw = {os.path.splitext(os.path.basename(p))[0]: load(p) for p in sorted(glob.glob(os.path.join(RES, "raw", "*.json")))}
+    judgments = {os.path.splitext(os.path.basename(p))[0]: load(p) for p in sorted(glob.glob(os.path.join(RES, "judgments", "*.json")))}
 
     # per (judge, case, condition) rows
     rows = []

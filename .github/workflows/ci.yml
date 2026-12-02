@@ -18,9 +18,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.9"
+      # 스킬 하한 = Python 3.9. 3.9 가 없는 러너 이미지에서도 uv 가 독립 실행형 3.9 를 받는다
+      - uses: astral-sh/setup-uv@v6
+      - run: uv python install 3.9
       - run: npm ci
       # mext build 는 .mext/targets 를 매번 새로 만든다: 업로드 ZIP 을 먼저 만들어 옮겨 두고 일반 묶음을 만든다
       - name: ChatGPT 업로드 ZIP
@@ -38,14 +38,20 @@ jobs:
           fi
       - name: 보존 점검 스크립트 (Python 3.9, 표준 라이브러리)
         run: |
-          python -m py_compile skills/korean-writing-editor/scripts/preservation_check.py evals/scripts/*.py
+          py="uv run --no-project --python 3.9 python"
+          $py --version
+          $py -m py_compile skills/korean-writing-editor/scripts/preservation_check.py evals/scripts/*.py
           printf '홍석원은 3월에 떠났다.\n' > before.txt
           printf '홍석원은 4월에 떠났다.\n' > after.txt
-          python skills/korean-writing-editor/scripts/preservation_check.py --before before.txt --after after.txt --json > report.json
-          python -c "import json; json.load(open('report.json'))"
+          $py skills/korean-writing-editor/scripts/preservation_check.py --before before.txt --after after.txt --json > report.json
+          $py -c "import json; json.load(open('report.json'))"
+      - name: 평가 집계 재현 (score.py 결과 = 저장된 결과)
+        run: |
+          uv run --no-project --python 3.9 python evals/scripts/score.py > /dev/null
+          git diff --exit-code -- evals/results
       - name: SKILL.md 형식 (name = 폴더 이름, description ≤ 1024자)
         run: |
-          python - <<'PY'
+          python3 - <<'PY'
           import pathlib, re, sys
           for p in pathlib.Path("skills").glob("*/SKILL.md"):
               fm = p.read_text(encoding="utf-8").split("---")[1]

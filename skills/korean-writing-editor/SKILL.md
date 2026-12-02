@@ -4,7 +4,7 @@ description: 한국어 글을 쓰고(Write), 진단하고(Diagnose), 고치고(E
 license: MIT
 compatibility: 특정 하네스에 의존하지 않는다. 파일 읽기만 있으면 동작하며, scripts/는 Python 3.9+ 표준 라이브러리로 실행되는 선택 도구다.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   language: ko-KR
 ---
 
@@ -98,7 +98,7 @@ metadata:
 5. 새 문제가 생겼는가 (새 번역투, 억지 연결, 동의어 돌려쓰기, 더 긴 문장)
 6. 과하게 고쳤는가 (진단에 없던 문장이 바뀌었는가, 수정 근거를 하나씩 댈 수 있는가)
 
-`scripts/preservation_check.py`가 있으면 원문과 수정본을 넣어 수치·고유명사 후보·부정·양태 표현·인용문의 증감과 변경률을 확인한다. 이 스크립트는 **신호를 보고할 뿐 판정하지 않는다.** 변경률이 높아도 구조 수정이 정당하면 괜찮고, 낮아도 사실 하나가 바뀌었으면 실패다. 세부 기준은 [references/preservation-rules.md](references/preservation-rules.md).
+보존 점검 스크립트(`preservation_check.py`)가 이 스킬 폴더의 scripts 폴더에 있으면 원문과 수정본을 넣어 수치·고유명사 후보·부정·양태 표현·인용문의 증감과 변경률을 확인한다. 이 스크립트는 **신호를 보고할 뿐 판정하지 않는다.** 변경률이 높아도 구조 수정이 정당하면 괜찮고, 낮아도 사실 하나가 바뀌었으면 실패다. plugin으로 설치하면 스크립트가 없으므로 같은 항목을 직접 대조한다. 세부 기준은 [references/preservation-rules.md](references/preservation-rules.md).
 
 ### 7. Evaluate: 평가하고 멈춘다
 

@@ -1,7 +1,7 @@
 {
   "name": "korean-writing-editor",
   "displayName": "Korean Writing Editor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "한국어 글을 쓰고, 진단하고, 고치고, 평가하는 스킬. 사실과 의미를 지키며 필요한 곳만 원인에 맞게 고친다.",
   "author": {
     "name": "obov",

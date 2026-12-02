@@ -4,7 +4,7 @@ description: 한국어 글을 쓰고(Write), 진단하고(Diagnose), 고치고(E
 license: MIT
 compatibility: 특정 하네스에 의존하지 않는다. 파일 읽기만 있으면 동작하며, scripts/는 Python 3.9+ 표준 라이브러리로 실행되는 선택 도구다.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   language: ko-KR
 ---
 

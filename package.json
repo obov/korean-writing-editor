@@ -1,0 +1,27 @@
+{
+  "name": "korean-writing-editor",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "한국어 글 작성·진단·편집·평가 Agent Skill (ChatGPT · Claude plugin)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/obov/korean-writing-editor.git"
+  },
+  "homepage": "https://github.com/obov/korean-writing-editor#readme",
+  "bugs": {
+    "url": "https://github.com/obov/korean-writing-editor/issues"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "mext build --target all",
+    "build:upload": "mext build --target openai --bundle upload --archive",
+    "test": "mext test --target all"
+  },
+  "devDependencies": {
+    "@obov/mext": "0.12.0"
+  }
+}

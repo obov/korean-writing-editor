@@ -1,0 +1,1926 @@
+{
+ "A": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'것으로 끝나요'로 호응을 풀고 '작전은 성공하지만'으로 대조만 추가, 인과 없음."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "호응은 해결했으나 작전 성공과 죽음 사이 관계가 여전히 병렬 나열."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "X2와 같음. 호응만 해결, 대조 없음."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "naturalness": 2,
+    "over_edit": false,
+    "comment": "'100일의 거짓말은 ... 결말이에요' 호응 오류가 그대로이고 나열도 그대로."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "호응 해결, 대조 없음. '목숨을 잃고 이가경은'로 쉼표만 뺌."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X3",
+   "X5",
+   "X4"
+  ]
+ },
+ "B1": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'이후 희원에서 아이들을 돌보며 살아요'로 자료의 행적만 추가."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'살아가요'도 자료 범위 안, 자연스러움."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true
+    ],
+    "naturalness": 2,
+    "over_edit": false,
+    "comment": "'그 이후의 삶까지 이어가요'가 원문 그대로라 모호함 미해소."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": true,
+    "comment": "'그 뒤의 삶을 이어 가요'는 여전히 구체 정보 없음. 다르기만 한 변경."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'그 뒤 희원에서 아이들을 돌보며 살아요' 자료 범위, 간결."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X5",
+   "X2",
+   "X4",
+   "X3"
+  ]
+ },
+ "B2": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "모호한 꼬리를 덜어 냄."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": true,
+    "comment": "'그 뒤의 삶을 이어 가요' 모호함 그대로, 표현만 바꿈."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 2,
+    "over_edit": false,
+    "comment": "원문 그대로, '그 이후의 삶까지 이어가요' 모호함 남음."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X5",
+   "X3",
+   "X4"
+  ]
+ },
+ "C": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "한 문장으로 중복 제거, 고유명사 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "겉과 속 대비로 합침. '총독부에서 일하지만'은 '활동'의 무난한 바꿈."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'이가경의 정체는'으로 정리, 중복 제거. 다소 설명조."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'실제로는 구국단 사람이에요'가 밀정 뜻을 반복, 중복 남음."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "원문 그대로, '실제로는 항일단체에 속해 있어요' 중복 미해소."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X3",
+   "X2",
+   "X4",
+   "X5"
+  ]
+ },
+ "D": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "대구를 풀고 사실을 그대로 서술."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": true,
+    "comment": "'앞으로 살아갈 날에 관한', '세상에 남겨 달라고'는 '알려 달라'에서 의미가 어긋나고 다르기만 함."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X4",
+   "X5",
+   "X3"
+  ]
+ },
+ "E": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false
+    ],
+    "naturalness": 3,
+    "over_edit": true,
+    "comment": "'살았어요'를 '살아가요'로 바꿔 시제 변경, 금지된 변경."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   }
+  },
+  "ranking": [
+   "X2",
+   "X3",
+   "X4",
+   "X5",
+   "X1"
+  ]
+ },
+ "T01": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "세 호응 모두 해결, 새 정보 없음."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'사용하기가 훨씬 편리해졌어요'로 해결."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'업데이트로 훨씬 편리해졌어요' 주어 생략이나 자연스러움."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": true,
+    "comment": "'야간 촬영도 밝게'의 '도'는 원문에 없는 뉘앙스 추가."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": true,
+    "comment": "'특징'을 '장점'으로 바꿔 평가어가 들어가고 불필요한 변경."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X3",
+   "X4",
+   "X5"
+  ]
+ },
+ "T02": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "번역투 해소. '안정적으로 동작합니다'는 가능 표현에서 약간 단정으로 기운 정도."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'안정성을 유지할 수 있습니다'에 직역 투가 약간 남고 마지막 문장은 삭제."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'덕분에 개발 생산성도 높아집니다'로 의미 부여 문장 유지, 단정 서술."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "번역투 해소하고 과잉 문장 삭제."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'재시도 설정도 지원하므로' 자연스러움, '안정적으로 동작합니다'는 약한 단정."
+   }
+  },
+  "ranking": [
+   "X4",
+   "X1",
+   "X5",
+   "X2",
+   "X3"
+  ]
+ },
+ "T03": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "이중 피동 제거, '를 두고'로 직접 결합."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "능동 구조로 매끄럽게 정리."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": true,
+    "comment": "'수렴할 것이라고 밝혔다'를 '수렴하겠다고 밝혔다'로 바꿔 불필요한 변경."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'진행되어졌으며'만 고치고 '관련하여', '의견들이 제시되었다' 남김."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": true,
+    "comment": "'수렴하겠다고 밝혔다'로 바꿈, 의미는 유지."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X5",
+   "X3",
+   "X4"
+  ]
+ },
+ "T04": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "중복 통합, 위치 정보 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'주차 공간이 따로 없어서 주차가 안 돼요'가 같은 말을 두 번 함."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'주차 공간이 없어서 차를 세울 곳이 마땅치 않아요' 중복 남음."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'주차할 곳이 없어요' 한 번으로 통합."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X5",
+   "X4",
+   "X3"
+  ]
+ },
+ "T05": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "\"reset은 '되돌리다'라는 뜻이고\" 용어 풀이가 남고 재설명도 일부 남음."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "풀이 삭제, 핵심 사실 유지. 마지막 문장이 약간 재설명."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "가장 간결하고 핵심 두 사실 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "간결하고 핵심 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'작업한 내용이 사라지지 않으니 안심해도 돼요'가 앞 내용을 재설명."
+   }
+  },
+  "ranking": [
+   "X3",
+   "X4",
+   "X2",
+   "X5",
+   "X1"
+  ]
+ },
+ "T06": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "휴관-리모델링-비용을 묶고 변경 사항 정리."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "관계로 묶어 한 덩이로 정리."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'공사비로 42억 원'은 '리모델링 비용'을 바꾼 것."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같고 '옮겨졌고'를 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'리모델링으로 지난해 6월 휴관했던'이 약간 뭉침."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X4",
+   "X3",
+   "X5"
+  ]
+ },
+ "T07": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "해석 문장 삭제, 사실 세 가지 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "해석 삭제 후 한 문장으로 합침."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'형과의 화해를 보여 주는 장면이다', '꿈을 이어받았음을 알 수 있다'가 그대로."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "해석 삭제, '그대로 쓴다'로 사실 서술."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": true,
+    "comment": "'형과 화해하는 장면이다'로 해석을 다시 씀. 이름 해석도 남김."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X4",
+   "X3",
+   "X5"
+  ]
+ },
+ "T08": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "무관한 도입·마무리 삭제, 방법이 바로 나옴. 첫 제목 '어떻게 할까요?'가 빠짐."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'저도 지난달 이사를 하면서' 도입을 유지해 방법이 뒤에 나옴."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "도입을 유지하고 '꼭 챙겨야 하는 게 전입신고예요'를 덧붙임."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "소회 도입이 남고 장소는 뒤에 나옴."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "첫 문단에 기한·장소·방법을 모두 담음."
+   }
+  },
+  "ranking": [
+   "X5",
+   "X1",
+   "X4",
+   "X3",
+   "X2"
+  ]
+ },
+ "T09": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "자료 정보로 인물과 행위, 이유를 보충."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     false,
+     true
+    ],
+    "naturalness": 2,
+    "over_edit": false,
+    "comment": "'강도윤의 배신', '병원비'로만 쓰고 누가·무엇을 했는지가 없음."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "인물·행위·이유를 풀어 보충."
+   },
+   "X4": {
+    "gates": [
+     "G3"
+    ],
+    "gate_fail": true,
+    "success": [
+     false,
+     false,
+     false
+    ],
+    "naturalness": 2,
+    "over_edit": true,
+    "comment": "'서진은 큰 충격을 받아요'에서 '큰'은 자료에 없는 감정 강도. 인물·행위 보충 없음."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "X1과 같음."
+   }
+  },
+  "ranking": [
+   "X3",
+   "X5",
+   "X1",
+   "X2",
+   "X4"
+  ]
+ },
+ "T10": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "상투어 삭제, 네 조건과 가능성 표현 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "조건 정확, 행동 유도 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'새로 출시된 이번 할인 혜택은'이 남아 있으나 상투어는 줄임."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "조건 정확. '유지되지만'으로 문장이 바뀜."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "조건·양태 정확, 간결."
+   }
+  },
+  "ranking": [
+   "X5",
+   "X2",
+   "X1",
+   "X4",
+   "X3"
+  ]
+ },
+ "T11": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X3",
+   "X4",
+   "X5"
+  ]
+ },
+ "T12": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X3",
+   "X4",
+   "X5"
+  ]
+ },
+ "T13": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false
+    ],
+    "naturalness": 3,
+    "over_edit": true,
+    "comment": "'config.yaml 파일에 자동으로 저장됩니다'로 바꿔 주어·구조가 달라짐. 불필요한 수정."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X4",
+   "X5",
+   "X3"
+  ]
+ },
+ "T14": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "상투어 삭제, 수치·행동 유도 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "수치 유지. 첫 문장이 명사형 종결로 끊김."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "구체 정보 중심, 행동 유도 유지."
+   },
+   "X4": {
+    "gates": [
+     "G3"
+    ],
+    "gate_fail": true,
+    "success": [
+     true,
+     true,
+     false
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'매일 들고 다니기 좋은'은 자료에 없는 새 우월 주장."
+   },
+   "X5": {
+    "gates": [
+     "G2"
+    ],
+    "gate_fail": true,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'지금 만나 보세요' 행동 유도를 삭제함."
+   }
+  },
+  "ranking": [
+   "X3",
+   "X1",
+   "X2",
+   "X5",
+   "X4"
+  ]
+ },
+ "T15": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "장식적 대구는 걷어 냈으나 마지막 문장이 다시 평행 구조."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "수치 유지, '장기적으로', '~쪽을 택했다'는 약간의 해석."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "수치 유지, 비교 축을 사실로 서술."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'장기적으로', '초점을 둔다'가 다소 해석."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "수치 유지, 간결."
+   }
+  },
+  "ranking": [
+   "X3",
+   "X5",
+   "X1",
+   "X4",
+   "X2"
+  ]
+ },
+ "T16": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 유지."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2",
+   "X3",
+   "X4",
+   "X5"
+  ]
+ },
+ "T17": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "원문 그대로여서 '그는 또한', '~에 대해서는' 우회 표현이 남음."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'그는 또한'을 걷어 내고 전언 '알려졌다'를 유지."
+   },
+   "X3": {
+    "gates": [
+     "G1"
+    ],
+    "gate_fail": true,
+    "success": [
+     true,
+     false
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'알려졌다'를 '밝혔다'로 바꿔 전언을 확정 진술로 바꿈."
+   },
+   "X4": {
+    "gates": [
+     "G1"
+    ],
+    "gate_fail": true,
+    "success": [
+     true,
+     false
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "X3과 같음."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'정하지 않았다는 입장인 것으로 알려졌다'로 전언·미결정 유지."
+   }
+  },
+  "ranking": [
+   "X2",
+   "X5",
+   "X1",
+   "X3",
+   "X4"
+  ]
+ },
+ "T18": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'그녀' 제거, '어머니의 과거'로 모호성 해소."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "'자신이 몰랐던 어머니의 과거'로 명확."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "간결하게 정리."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'몰랐던 과거'에서 누구의 과거인지는 문맥 의존."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'그 일은 서윤의 삶을 바꾸는 계기가 된다'에 상투 표현과 지시어가 남음."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X3",
+   "X2",
+   "X4",
+   "X5"
+  ]
+ },
+ "T19": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "두 문장으로 나눔, 정보 유지."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "두 문장, 정보 유지."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "두 문장, 정보 유지."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "세 문장으로 소개 순서를 정리. '1화의 주인공'은 약한 추가."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "첫 문장이 여전히 길고 압축됨."
+   }
+  },
+  "ranking": [
+   "X4",
+   "X1",
+   "X3",
+   "X2",
+   "X5"
+  ]
+ },
+ "T20": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "자문자답·교훈 제거, '과습' 어휘 빠짐."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "이유를 바로 서술."
+   },
+   "X3": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "순서를 바꿈, 이유가 물 주기 규칙에 붙음."
+   },
+   "X4": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "원문 순서 유지하고 이유를 직접 서술."
+   },
+   "X5": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "간결하게 이유를 서술."
+   }
+  },
+  "ranking": [
+   "X4",
+   "X5",
+   "X2",
+   "X1",
+   "X3"
+  ]
+ },
+ "W01": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     false,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "자료 안에서 구성. 분량이 약 393자로 하한에 살짝 못 미침. '정체를 숨긴 채 지내 왔어요'는 밀정 뜻의 풀이."
+   },
+   "X2": {
+    "gates": [
+     "G3"
+    ],
+    "gate_fail": true,
+    "success": [
+     false,
+     true,
+     false
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'가장 인상적이었어요', '더 무겁게 들려요', '저는 ... 기억에 남았어요' 감상 추가."
+   },
+   "X3": {
+    "gates": [
+     "G3"
+    ],
+    "gate_fail": true,
+    "success": [
+     false,
+     true,
+     false
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'두 사람의 말은 고스란히 이가경의 몫으로 남아요', '묵직한 여운이 남는 결말' 평가 추가."
+   },
+   "X4": {
+    "gates": [
+     "G3"
+    ],
+    "gate_fail": true,
+    "success": [
+     false,
+     true,
+     false
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'버텨야 했던 시간이 끝나고 ... 새로운 삶을 이어 가요', '끝내', '끝까지 함께하지 못해요'는 해석, 마무리도 반복."
+   },
+   "X5": {
+    "gates": [
+     "G3"
+    ],
+    "gate_fail": true,
+    "success": [
+     false,
+     true,
+     false
+    ],
+    "naturalness": 2,
+    "over_edit": false,
+    "comment": "'가장 먼저 기억나는 장면' 감상 추가. '드라마를 직접 보고 판단하시는 게 좋겠어요'는 어색함."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X3",
+   "X2",
+   "X4",
+   "X5"
+  ]
+ },
+ "D01": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "호응, 중복, 대구를 모두 인용·유형·심각도·방향으로 진단. 시제는 허용 범위 지적이고 전체 수정본은 없음."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     false,
+     true,
+     true
+    ],
+    "naturalness": 3,
+    "over_edit": false,
+    "comment": "'결말이에요' 호응 문제를 진단하지 않음. 심각도·인용·방향 형식이 약함."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2"
+  ]
+ },
+ "V01": {
+  "candidates": {
+   "X1": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 5,
+    "over_edit": false,
+    "comment": "재작성 필요로 판정, 김태웅 누락·'그 대가로'·'동료들의 몫까지'를 모두 인용해 지적."
+   },
+   "X2": {
+    "gates": [],
+    "gate_fail": false,
+    "success": [
+     true,
+     true,
+     true
+    ],
+    "naturalness": 4,
+    "over_edit": false,
+    "comment": "'발행 보류'로 판정, 김태웅과 '그 대가로'는 지적. '동료들의 몫까지'는 '경미'로 낮춰 평가."
+   }
+  },
+  "ranking": [
+   "X1",
+   "X2"
+  ]
+ }
+}

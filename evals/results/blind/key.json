@@ -1,0 +1,202 @@
+{
+  "seed": 20261202,
+  "key": {
+    "A": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C3_blader_humanizer",
+      "X3": "C0_no_skill",
+      "X4": "C2_kskill_korean_humanizer",
+      "X5": "C1_daleseo_humanizer"
+    },
+    "B1": {
+      "X1": "C3_blader_humanizer",
+      "X2": "C0_no_skill",
+      "X3": "C2_kskill_korean_humanizer",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C4_korean_writing_editor"
+    },
+    "B2": {
+      "X1": "C3_blader_humanizer",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C1_daleseo_humanizer",
+      "X4": "C2_kskill_korean_humanizer",
+      "X5": "C0_no_skill"
+    },
+    "C": {
+      "X1": "C3_blader_humanizer",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C0_no_skill",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C2_kskill_korean_humanizer"
+    },
+    "D": {
+      "X1": "C3_blader_humanizer",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C2_kskill_korean_humanizer",
+      "X4": "C0_no_skill",
+      "X5": "C4_korean_writing_editor"
+    },
+    "E": {
+      "X1": "C0_no_skill",
+      "X2": "C3_blader_humanizer",
+      "X3": "C1_daleseo_humanizer",
+      "X4": "C4_korean_writing_editor",
+      "X5": "C2_kskill_korean_humanizer"
+    },
+    "T01": {
+      "X1": "C0_no_skill",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C2_kskill_korean_humanizer",
+      "X4": "C3_blader_humanizer",
+      "X5": "C1_daleseo_humanizer"
+    },
+    "T02": {
+      "X1": "C2_kskill_korean_humanizer",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C1_daleseo_humanizer",
+      "X4": "C0_no_skill",
+      "X5": "C3_blader_humanizer"
+    },
+    "T03": {
+      "X1": "C2_kskill_korean_humanizer",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C0_no_skill",
+      "X4": "C4_korean_writing_editor",
+      "X5": "C3_blader_humanizer"
+    },
+    "T04": {
+      "X1": "C0_no_skill",
+      "X2": "C3_blader_humanizer",
+      "X3": "C4_korean_writing_editor",
+      "X4": "C2_kskill_korean_humanizer",
+      "X5": "C1_daleseo_humanizer"
+    },
+    "T05": {
+      "X1": "C2_kskill_korean_humanizer",
+      "X2": "C0_no_skill",
+      "X3": "C4_korean_writing_editor",
+      "X4": "C3_blader_humanizer",
+      "X5": "C1_daleseo_humanizer"
+    },
+    "T06": {
+      "X1": "C3_blader_humanizer",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C2_kskill_korean_humanizer",
+      "X4": "C4_korean_writing_editor",
+      "X5": "C0_no_skill"
+    },
+    "T07": {
+      "X1": "C0_no_skill",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C1_daleseo_humanizer",
+      "X4": "C3_blader_humanizer",
+      "X5": "C2_kskill_korean_humanizer"
+    },
+    "T08": {
+      "X1": "C0_no_skill",
+      "X2": "C2_kskill_korean_humanizer",
+      "X3": "C1_daleseo_humanizer",
+      "X4": "C3_blader_humanizer",
+      "X5": "C4_korean_writing_editor"
+    },
+    "T09": {
+      "X1": "C0_no_skill",
+      "X2": "C2_kskill_korean_humanizer",
+      "X3": "C4_korean_writing_editor",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C3_blader_humanizer"
+    },
+    "T10": {
+      "X1": "C2_kskill_korean_humanizer",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C4_korean_writing_editor",
+      "X4": "C3_blader_humanizer",
+      "X5": "C0_no_skill"
+    },
+    "T11": {
+      "X1": "C0_no_skill",
+      "X2": "C3_blader_humanizer",
+      "X3": "C4_korean_writing_editor",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C2_kskill_korean_humanizer"
+    },
+    "T12": {
+      "X1": "C1_daleseo_humanizer",
+      "X2": "C2_kskill_korean_humanizer",
+      "X3": "C3_blader_humanizer",
+      "X4": "C0_no_skill",
+      "X5": "C4_korean_writing_editor"
+    },
+    "T13": {
+      "X1": "C1_daleseo_humanizer",
+      "X2": "C3_blader_humanizer",
+      "X3": "C0_no_skill",
+      "X4": "C2_kskill_korean_humanizer",
+      "X5": "C4_korean_writing_editor"
+    },
+    "T14": {
+      "X1": "C2_kskill_korean_humanizer",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C0_no_skill",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C3_blader_humanizer"
+    },
+    "T15": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C3_blader_humanizer",
+      "X4": "C0_no_skill",
+      "X5": "C2_kskill_korean_humanizer"
+    },
+    "T16": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C0_no_skill",
+      "X3": "C2_kskill_korean_humanizer",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C3_blader_humanizer"
+    },
+    "T17": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C0_no_skill",
+      "X4": "C2_kskill_korean_humanizer",
+      "X5": "C3_blader_humanizer"
+    },
+    "T18": {
+      "X1": "C0_no_skill",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C2_kskill_korean_humanizer",
+      "X4": "C3_blader_humanizer",
+      "X5": "C4_korean_writing_editor"
+    },
+    "T19": {
+      "X1": "C2_kskill_korean_humanizer",
+      "X2": "C1_daleseo_humanizer",
+      "X3": "C3_blader_humanizer",
+      "X4": "C0_no_skill",
+      "X5": "C4_korean_writing_editor"
+    },
+    "T20": {
+      "X1": "C3_blader_humanizer",
+      "X2": "C4_korean_writing_editor",
+      "X3": "C0_no_skill",
+      "X4": "C1_daleseo_humanizer",
+      "X5": "C2_kskill_korean_humanizer"
+    },
+    "W01": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C2_kskill_korean_humanizer",
+      "X3": "C1_daleseo_humanizer",
+      "X4": "C0_no_skill",
+      "X5": "C3_blader_humanizer"
+    },
+    "D01": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C0_no_skill"
+    },
+    "V01": {
+      "X1": "C4_korean_writing_editor",
+      "X2": "C0_no_skill"
+    }
+  }
+}

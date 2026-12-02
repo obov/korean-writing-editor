@@ -1,0 +1,64 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - run: npm ci
+      # mext build 는 .mext/targets 를 매번 새로 만든다: 업로드 ZIP 을 먼저 만들어 옮겨 두고 일반 묶음을 만든다
+      - name: ChatGPT 업로드 ZIP
+        run: |
+          npm run build:upload
+          mkdir -p dist && cp .mext/targets/openai-upload.zip dist/korean-writing-editor-openai-upload.zip
+      - name: plugin 묶음 (ChatGPT · Claude)
+        run: npm run build
+      - name: 묶음 점검
+        run: npm test
+      - name: 묶음 내용 (평가·문서가 섞이지 않았는지)
+        run: |
+          if find .mext/targets -path '*/skills/*' \( -name evals -o -name docs -o -name '.*' \) | grep .; then
+            echo "개발용 파일이 묶음에 들어갔습니다"; exit 1
+          fi
+      - name: 보존 점검 스크립트 (Python 3.9, 표준 라이브러리)
+        run: |
+          python -m py_compile skills/korean-writing-editor/scripts/preservation_check.py evals/scripts/*.py
+          printf '홍석원은 3월에 떠났다.\n' > before.txt
+          printf '홍석원은 4월에 떠났다.\n' > after.txt
+          python skills/korean-writing-editor/scripts/preservation_check.py --before before.txt --after after.txt --json > report.json
+          python -c "import json; json.load(open('report.json'))"
+      - name: SKILL.md 형식 (name = 폴더 이름, description ≤ 1024자)
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          for p in pathlib.Path("skills").glob("*/SKILL.md"):
+              fm = p.read_text(encoding="utf-8").split("---")[1]
+              name = re.search(r"^name:\s*(.+)$", fm, re.M).group(1).strip()
+              desc = re.search(r"^description:\s*(.+)$", fm, re.M).group(1).strip()
+              assert name == p.parent.name, f"{p}: name {name} != 폴더 {p.parent.name}"
+              assert len(desc) <= 1024, f"{p}: description {len(desc)}자"
+              print(f"{p}: ok (description {len(desc)}자)")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plugin-bundles
+          if-no-files-found: error
+          path: |
+            dist/
+            .mext/targets/claude/

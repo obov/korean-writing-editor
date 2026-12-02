@@ -1,0 +1,57 @@
+name: 잘못된 편집·작성 제보
+description: 스킬이 사실을 바꿨거나, 내용을 지어냈거나, 멀쩡한 문장을 고쳤거나, 어색하게 고친 경우
+labels: [bad-edit]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        개인정보나 공개하면 안 되는 글은 지우거나 바꿔서 올려 주세요. 한국어·영어 모두 괜찮습니다.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 모드
+      options: [Edit (고치기), Write (새 글 쓰기), Diagnose (진단), Evaluate (평가), 모름]
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 문제 종류
+      multiple: true
+      options:
+        - 사실 왜곡 (원문·자료와 다른 내용)
+        - 근거 없는 정보 추가 (감상, 해석, 인과 지어내기)
+        - 핵심 정보 손실
+        - 고칠 필요 없는 문장을 고침
+        - 고쳐야 할 문제를 놓침
+        - 고친 결과가 어색함
+        - 사용자 제약 위반 (분량, 문체, 형식)
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 입력
+      description: 원문(또는 Write의 자료와 요청). 자료를 함께 줬다면 자료도 넣어 주세요.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: 스킬 출력
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 무엇이 문제이고, 어떻게 됐어야 하나
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 환경
+      description: "예: Claude Code + Opus 5.5, ChatGPT plugin, 스킬 버전 1.0.1"

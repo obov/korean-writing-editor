@@ -1,0 +1,14 @@
+{
+  "name": "korean-writing-plugins",
+  "owner": {
+    "name": "obov",
+    "url": "https://github.com/obov"
+  },
+  "description": "한국어 글쓰기·편집 plugin",
+  "plugins": [
+    {
+      "name": "korean-writing-editor",
+      "source": "./"
+    }
+  ]
+}

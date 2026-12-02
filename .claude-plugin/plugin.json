@@ -1,0 +1,25 @@
+{
+  "name": "korean-writing-editor",
+  "displayName": "Korean Writing Editor",
+  "version": "1.0.1",
+  "description": "한국어 글을 쓰고, 진단하고, 고치고, 평가하는 스킬. 사실과 의미를 지키며 필요한 곳만 원인에 맞게 고친다.",
+  "author": {
+    "name": "obov",
+    "url": "https://github.com/obov"
+  },
+  "homepage": "https://github.com/obov/korean-writing-editor",
+  "repository": "https://github.com/obov/korean-writing-editor",
+  "license": "MIT",
+  "keywords": [
+    "korean",
+    "writing",
+    "editing",
+    "한국어",
+    "글쓰기",
+    "교정"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/obov/korean-writing-editor#readme",
+  "supportUrl": "https://github.com/obov/korean-writing-editor/issues",
+  "privacyPolicyUrl": "https://github.com/obov/korean-writing-editor/blob/main/PRIVACY.md"
+}
